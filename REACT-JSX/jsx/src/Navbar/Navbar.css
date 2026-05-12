@@ -1,0 +1,30 @@
+.image {
+    width: 180px;
+    border-radius: 20px;
+    display: block;
+    margin: 15px auto;   /* center image with spacing */
+}
+
+.Card {
+    background-color: bisque;
+    width: 250px;
+    height: 350px;
+    border-radius: 20px;
+    display: inline-block;
+    margin: 20px;   /* gap between cards */
+    vertical-align: top;
+}
+
+.stack {
+    text-align: center;
+}
+
+.para {
+    text-align: center;
+}
+
+.heading
+{
+    text-align: center;
+    font-family: sans-serif;
+}
